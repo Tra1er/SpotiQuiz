@@ -16,12 +16,9 @@ export default function LandingPage() {
 
   return (
     <div className="landing">
-      {/* Background orbs */}
-      <div className="landing-bg-orb" />
-      <div className="landing-bg-orb" />
-      <div className="landing-bg-orb" />
-
       <div className="landing-content">
+        <section className="quiz-intro">
+          <p className="quiz-brand">SpotiQuiz / Digital Works</p>
         {/* Equalizer */}
         <div className="equalizer">
           <div className="bar" />
@@ -32,7 +29,7 @@ export default function LandingPage() {
         </div>
 
         <h1 className="landing-title">
-          Guess the <span className="accent">Song</span>
+          Know the <span className="accent">song?</span>
         </h1>
         <p className="landing-subtitle">
           Listen to Spotify track previews, guess the song from 4 options, and
@@ -53,12 +50,16 @@ export default function LandingPage() {
           </button>
         </div>
 
+        <p className="quiz-foot">An independent music game by <a href="https://tra1er.github.io/digital-work-portfolio/">Digital Works</a>.</p>
+        </section>
         <div className="join-section glass-card" style={{ padding: '32px' }}>
-          <h3>Join a Quiz</h3>
+          <h3>Join a quiz.</h3>
+          <p>Enter the code shared by your host to get started.</p>
           <form onSubmit={handleJoin}>
             <div className="join-input-group">
               <input
                 id="quiz-code-input"
+                aria-label="Quiz code"
                 type="text"
                 placeholder="Enter quiz code..."
                 value={quizCode}
